@@ -1,0 +1,134 @@
+{
+  "nav": {
+    "home": "Home",
+    "clients": "Clients",
+    "works": "Work",
+    "videos": "Videos",
+    "cases": "Case studies",
+    "contact": "Contact us",
+    "book": "Book a call",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "homeAria": "Fotovoltaico Marketing, home",
+    "offices": "Padua · Dubai",
+    "agency": "Holdup Agency"
+  },
+  "home": {
+    "metaTitle": "Fotovoltaico Marketing | Solar marketing that drives leads",
+    "metaDescription": "Marketing for solar companies: Meta and Google ads, vertical videos and booked appointments for installers, distributors and manufacturers.",
+    "pill": "Portfolio · Energy sector",
+    "title": "Marketing[\\n]that delivers[\\n]{real results.}",
+    "subtitle": "The work, videos and results for the energy companies we partner with: installers, distributors and manufacturers.",
+    "ctaWorks": "See our work",
+    "ctaCases": "Case studies",
+    "meta": [
+      {
+        "k": "Sector",
+        "v": "Energy and solar"
+      },
+      {
+        "k": "Services",
+        "v": "Ads · Video · Setters"
+      },
+      {
+        "k": "Offices",
+        "v": "Padua · Dubai"
+      }
+    ],
+    "scroll": "Scroll",
+    "brands": "Brands we work with",
+    "statsEyebrow": "The numbers",
+    "statsTitle": "Results, {not likes.}",
+    "statsLead": "We start from the client's revenue goal and turn it into installations, leads and booked appointments.",
+    "worksEyebrow": "Work",
+    "worksTitle": "What we did, {and for whom.}",
+    "worksCta": "All work",
+    "videosEyebrow": "Video library",
+    "videosTitle": "An angle for {every lead.}",
+    "videosCta": "All videos",
+    "casesEyebrow": "Case studies",
+    "casesTitle": "One system, {in numbers.}",
+    "casesCta": "All case studies"
+  },
+  "showreel": {
+    "badge": "Showreel 2026",
+    "label": "Showreel",
+    "caption": "Vertical videos for the energy sector",
+    "aria": "Watch the showreel"
+  },
+  "clients": {
+    "metaTitle": "Solar and energy clients",
+    "metaDescription": "The solar and energy brands we work with: manufacturers, distributors and installers. The work, videos and results for each client.",
+    "pill": "Clients",
+    "title": "The brands[\\n]{we work with.}",
+    "lead": "Energy companies: manufacturers, distributors and installers. Open a client to see their work and videos.",
+    "work": "project",
+    "worksPlural": "projects",
+    "video": "videos"
+  },
+  "client": {
+    "pill": "Client",
+    "metaTitle": "{name}: marketing work and videos",
+    "back": "All clients",
+    "sector": "Sector",
+    "works": "Work",
+    "videos": "Videos",
+    "website": "Visit website ↗",
+    "metaDescription": "Campaigns, videos and marketing results delivered by Fotovoltaico Marketing for {name}, in the solar and energy sector.",
+    "worksEyebrow": "Work",
+    "worksTitle": "What we built {together.}",
+    "videosEyebrow": "Videos",
+    "videosTitle": "The {videos.}",
+    "empty": "Work and videos coming soon."
+  },
+  "works": {
+    "metaTitle": "Work: solar marketing campaigns",
+    "metaDescription": "Meta and Google campaigns, videos and customer acquisition systems built for solar installers and energy companies, with the results achieved.",
+    "pill": "Work",
+    "title": "What we did,[\\n]{and for whom.}",
+    "lead": "Campaigns, videos and acquisition systems built for energy companies."
+  },
+  "videos": {
+    "metaTitle": "Video marketing for solar companies",
+    "metaDescription": "Our library of vertical videos for solar companies: ads, authority and product videos. Filter by type or by client.",
+    "pill": "Video library",
+    "title": "An angle[\\n]{for every lead.}",
+    "lead": "Every vertical video we have produced. Filter by type or by client.",
+    "all": "All",
+    "filterType": "Filter by type",
+    "filterClient": "Filter by client",
+    "empty": "No videos for this filter.",
+    "watch": "Watch the video",
+    "close": "Close video",
+    "comingSoon": "Video coming soon",
+    "categories": {
+      "ads": "Ads",
+      "authority": "Authority",
+      "product": "Product"
+    }
+  },
+  "cases": {
+    "metaTitle": "Solar marketing case studies",
+    "metaDescription": "Real solar case studies: starting point, what we did and the results in leads, appointments and installations. No fluff.",
+    "pill": "Case studies",
+    "title": "Results[\\n]{in numbers.}",
+    "lead": "Starting point, what we did, results. No fluff.",
+    "badge": "Case study",
+    "actions": "What we did",
+    "read": "Read the case study"
+  },
+  "case": {
+    "back": "All case studies",
+    "metaTitle": "{name} case study",
+    "metaDescription": "How we delivered results for {name}: starting point, strategy and the numbers behind this solar marketing case study.",
+    "allWorks": "See all work for {name} →",
+    "step1": "Starting point",
+    "step2": "What we did",
+    "step3": "Results",
+    "videosEyebrow": "Videos",
+    "videosTitle": "The {campaign videos.}"
+  },
+  "footer": {
+    "title": "The next case study[\\n]is {yours.}"
+  }
+}

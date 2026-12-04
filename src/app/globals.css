@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ededed;
+  --foreground: #141416;
+  --accent: #2e2fe3;
+  --white: #cccccc;
+}
+
+@theme {
+  --breakpoint-xs: 390px;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1300px;
+  --breakpoint-2xl: 1920px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-white: var(--white);
+
+  /* Admin (/admin): pannelli sopra il fondo, definiti in app/(admin)/admin.css */
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+
+  /* Holdup Solar — token definiti solo dentro `.solar` (app/[locale]/(solar)/solar.css) */
+  --color-s-surface: var(--s-surface);
+  --color-s-surface-2: var(--s-surface-2);
+  --color-s-line: var(--s-line);
+  --color-s-muted: var(--s-muted);
+  --color-s-orange-2: var(--s-orange-2);
+  --font-s-display: var(--font-bricolage), "Helvetica Neue", Arial, sans-serif;
+  --font-s-body: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+  --font-s-mono: var(--font-plex-mono), ui-monospace, Menlo, monospace;
+}
+
+@layer utilities {
+  .font-ui {
+    font-family: var(--font-satoshi), sans-serif;
+  }
+  .font-satoshi {
+    font-family: var(--font-satoshi), sans-serif;
+  }
+  .font-inter-tight {
+    font-family: var(--font-inter-tight), sans-serif;
+    font-weight: 500;
+  }
+  .font-inter-tight-regular {
+    font-family: var(--font-inter-tight), sans-serif;
+    font-weight: 400;
+  }
+  .font-instrument-serif {
+    font-family: var(--font-instrument-serif), serif;
+  }
+  .font-instrument-serif-italic {
+    font-family: var(--font-instrument-serif), serif;
+    font-style: italic;
+  }
+  .font-figtree {
+    font-family: var(--font-figtree), sans-serif;
+    font-weight: 600;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ededed;
+    --foreground: #141416;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+@layer base {
+  p {
+    font-family: var(--font-inter-tight), sans-serif;
+    font-weight: 500;
+    font-size: 1rem; /* 16px */
+
+    @media (min-width: 1920px) {
+      font-size: 1.125rem; /* 18px */
+    }
+  }
+
+  h4 {
+    font-size: 0.875rem; /* 14px */
+
+    @media (min-width: 1920px) {
+      font-size: 1rem; /* 16px */
+    }
+  }
+
+  /* Tailwind v4 Preflight rimuove il cursor pointer dai bottoni. Lo ripristiniamo
+     per tutti gli elementi cliccabili così CTA, FAQ, switch lingua, ecc. mostrano
+     correttamente la manina al passaggio del mouse. */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  summary {
+    cursor: pointer;
+  }
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* BestWork carousel: hide cards before JS entrance animation takes over.
+   GSAP sets inline style.transform / style.opacity at runtime, which wins
+   over this class. Keeping the class always present avoids React
+   re-renders clobbering GSAP's inline values. */
+.bw-card-initial-hidden {
+  opacity: 0;
+  transform: scale(0);
+}

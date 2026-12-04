@@ -1,0 +1,330 @@
+{
+  "banner": {
+    "title": "Cookies and analytics",
+    "description": "We use strictly necessary cookies and, only with your consent, analytics and marketing tools (Google Analytics 4 and Meta Pixel) to understand how the site is used and measure campaigns.",
+    "acceptAll": "Accept all",
+    "reject": "Reject marketing",
+    "manage": "Manage preferences",
+    "privacyText": "For more information, see our",
+    "cookiePolicyLabel": "Cookie Policy"
+  },
+  "modal": {
+    "title": "Cookie preferences",
+    "closeAria": "Close",
+    "introTitle": "How we use cookies",
+    "introText": "You can accept or reject analytics/marketing cookies. Strictly necessary cookies remain active to deliver the service. Full details in the",
+    "introLinkLabel": "Cookie Policy",
+    "functionalTitle": "Strictly necessary cookies",
+    "functionalStatus": "Always on",
+    "functionalDescription": "Required for the site to work, security, load balancing, and storing your cookie choice (first party). Consent is not required under applicable ePrivacy rules for strictly necessary technologies.",
+    "marketingTitle": "Analytics and marketing cookies",
+    "marketingDescription": "Google Analytics 4 and Meta Pixel collect statistical and conversion data. They load only if you consent.",
+    "rejectAll": "Reject all non-essential",
+    "savePreferences": "Save preferences"
+  },
+  "managerAria": "Open cookie settings",
+  "cookiePolicy": {
+    "title": "Cookie Policy",
+    "subtitle": "Extended information on cookies and similar technologies — Fotovoltaico Marketing",
+    "lastUpdate": "22 April 2026",
+    "sidebarTitle": "Contents",
+    "sections": [
+      {
+        "id": "titolare",
+        "title": "Data controller",
+        "paragraphs": [
+          "The controller of personal data collected through this website is Holdup Agency, with address and contacts shown in the site footer (Shams Business Center, Sharjah Media City Free Zone, Sharjah — United Arab Emirates). Email: info@holdupagency.it."
+        ]
+      },
+      {
+        "id": "intro",
+        "title": "What cookies are",
+        "paragraphs": [
+          "Cookies are small text files that sites send to your device and that may be sent back on subsequent visits.",
+          "Similar technologies (e.g. local storage to remember a consent choice) may also be used. This policy explains what we use and why."
+        ]
+      },
+      {
+        "id": "tecnici",
+        "title": "Strictly necessary technologies",
+        "paragraphs": [
+          "These tools are required to operate the site and for security. They do not rely on marketing consent."
+        ],
+        "subsections": [
+          {
+            "title": "Vercel hosting",
+            "badge": "Necessary",
+            "paragraphs": [
+              "The site is hosted on Vercel Inc. (USA). Session or security identifiers may be used for routing and edge delivery."
+            ],
+            "links": [
+              { "label": "Vercel Privacy", "href": "https://vercel.com/legal/privacy-policy" }
+            ]
+          },
+          {
+            "title": "Consent preference (local storage)",
+            "badge": "Necessary",
+            "paragraphs": [
+              "We store your marketing consent choice and date under the key `holdup-cookie-consent` so we do not repeatedly prompt you beyond the terms described here."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "marketing",
+        "title": "Analytics and marketing (consent)",
+        "paragraphs": [
+          "These tools are activated only if you click “Accept all” or enable the category in the preference panel."
+        ],
+        "subsections": [
+          {
+            "title": "Google Analytics 4",
+            "badge": "Analytics / marketing",
+            "subtitle": "Provider: Google LLC (USA)",
+            "paragraphs": [
+              "We measure visits and events in aggregate. Cookies such as `_ga`, `_ga_*`, `_gid`, `_gat` may be set with typical durations up to 24 months for `_ga`."
+            ],
+            "links": [
+              { "label": "Google Privacy", "href": "https://policies.google.com/privacy" }
+            ]
+          },
+          {
+            "title": "Meta Pixel",
+            "badge": "Marketing",
+            "subtitle": "Provider: Meta Platforms (USA / Ireland)",
+            "paragraphs": [
+              "Conversion measurement and advertising analytics. Cookies such as `_fbp` may be used."
+            ],
+            "links": [
+              { "label": "Meta Data Policy", "href": "https://www.facebook.com/privacy/policy" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "base-giuridica",
+        "title": "Legal bases",
+        "paragraphs": [
+          "Strictly necessary cookies: legitimate interests / legal obligations as applicable under the ePrivacy framework.",
+          "Analytics/marketing cookies: consent under Art. 6(1)(a) GDPR."
+        ]
+      },
+      {
+        "id": "trasferimenti",
+        "title": "International transfers",
+        "paragraphs": [
+          "Some providers (Google, Meta, Vercel) may process data in the United States. Where applicable, appropriate safeguards such as the EU-US Data Privacy Framework and/or Standard Contractual Clauses are used.",
+          "The controller is established in the UAE: data may also be accessible from that jurisdiction; EEA users retain the rights described in our Privacy Policy."
+        ]
+      },
+      {
+        "id": "conservazione",
+        "title": "Retention",
+        "paragraphs": [
+          "Third-party cookie lifetimes follow vendor documentation.",
+          "If you reject marketing cookies, we may ask again after 5 days. If you accept, we keep proof of consent for a reasonable period (e.g. 12 months) unless regulations require updates."
+        ]
+      },
+      {
+        "id": "conseguenze",
+        "title": "Effect of your choices",
+        "paragraphs": [
+          "If you reject analytics/marketing: the site remains usable; GA4 and Meta Pixel will not load.",
+          "If you accept: we may measure traffic and conversions using those tools’ default features."
+        ]
+      },
+      {
+        "id": "diritti",
+        "title": "Your rights",
+        "paragraphs": [
+          "Under GDPR Articles 15–22 you may request access, rectification, erasure, restriction, portability, objection where applicable, and withdraw consent for consent-based processing.",
+          "Contact: info@holdupagency.it."
+        ]
+      },
+      {
+        "id": "autorita",
+        "title": "Supervisory authority",
+        "paragraphs": [
+          "Italian Data Protection Authority (Garante) — www.garanteprivacy.it — Piazza Venezia 11, 00187 Rome."
+        ]
+      },
+      {
+        "id": "prima-terza",
+        "title": "First-party vs third-party",
+        "paragraphs": [
+          "First-party: set by our domain (e.g. consent preference storage).",
+          "Third-party: set by Google/Meta when you consent to analytics/marketing tools."
+        ]
+      },
+      {
+        "id": "gestione",
+        "title": "Browser controls",
+        "paragraphs": [
+          "You can delete or block cookies from your browser settings."
+        ],
+        "subsections": [
+          {
+            "title": "Official guides",
+            "links": [
+              { "label": "Chrome", "href": "https://support.google.com/chrome/answer/95647" },
+              { "label": "Firefox", "href": "https://support.mozilla.org/en-US/kb/cookies-information-websites-store-on-your-computer" },
+              { "label": "Safari", "href": "https://support.apple.com/guide/safari/sfri11471/mac" },
+              { "label": "Edge", "href": "https://support.microsoft.com/en-us/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "privacy-link",
+        "title": "Privacy Policy",
+        "paragraphs": [
+          "For personal data processing purposes, categories, recipients, and further information, see the Privacy Policy on this website."
+        ]
+      },
+      {
+        "id": "aggiornamenti",
+        "title": "Updates",
+        "paragraphs": [
+          "We may update this Cookie Policy. The date at the top reflects the last substantive revision."
+        ]
+      },
+      {
+        "id": "contatti",
+        "title": "Contact",
+        "paragraphs": [
+          "Questions about this policy: info@holdupagency.it"
+        ]
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "subtitle": "Privacy information — Fotovoltaico Marketing",
+    "lastUpdate": "22 April 2026",
+    "sidebarTitle": "Contents",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Controller",
+        "paragraphs": [
+          "Controller: Holdup Agency — Shams Business Center, Sharjah Media City Free Zone, Sharjah — United Arab Emirates. Email: info@holdupagency.it."
+        ]
+      },
+      {
+        "id": "intro",
+        "title": "Scope",
+        "paragraphs": [
+          "This policy describes how we process personal data through fotovoltaicomarketing.it (and subdomains operated by the same controller), including booking forms."
+        ]
+      },
+      {
+        "id": "collected",
+        "title": "Data we collect",
+        "paragraphs": [
+          "Data you provide: through the booking form we collect name, email, call type, selected date/time slot, and optional message.",
+          "Technical data: server/hosting logs, IP address, user agent; and — only with consent — data collected via Google Analytics 4 and Meta Pixel.",
+          "Cookie consent records: preference and timestamp stored locally on your device (local storage)."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Purposes and legal bases",
+        "paragraphs": [
+          "Call booking handling: performance of a contract / pre-contractual measures (Art. 6(1)(b) GDPR).",
+          "Transactional emails (confirmation, internal notification): same basis and/or legitimate interests (Art. 6(1)(f) GDPR), balanced with your rights.",
+          "Creating a calendar event in the controller’s Google Calendar: scheduling (Art. 6(1)(b)).",
+          "Audience and campaign measurement (GA4, Meta Pixel): consent (Art. 6(1)(a) GDPR).",
+          "Security, abuse prevention, and legal compliance: legitimate interests / legal obligations (Art. 6(1)(c)(f))."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Recipients / processors",
+        "paragraphs": [
+          "We use service providers who process data on our behalf under appropriate agreements."
+        ],
+        "subsections": [
+          {
+            "title": "Vercel Inc.",
+            "paragraphs": ["Website hosting and delivery (edge infrastructure)."]
+          },
+          {
+            "title": "Google",
+            "paragraphs": [
+              "Google Calendar API for creating booking events; Google Analytics 4 only with consent."
+            ]
+          },
+          {
+            "title": "Meta Platforms",
+            "paragraphs": ["Meta Pixel only with marketing consent."]
+          },
+          {
+            "title": "Resend Inc.",
+            "paragraphs": [
+              "Transactional email delivery (booking confirmation and internal notifications). Email content includes the data you submitted."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "Retention",
+        "paragraphs": [
+          "Booking data: kept in the controller’s Google Calendar until deleted or superseded, subject to legal obligations.",
+          "Email provider logs: per vendor policy (typically limited retention for deliverability and abuse prevention).",
+          "Analytics/marketing: per Google/Meta policies; withdrawing consent stops new collection via those tools."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Your rights",
+        "paragraphs": [
+          "You may exercise GDPR rights (access, rectification, erasure, restriction, portability, objection where applicable) and withdraw consent without affecting the lawfulness of processing based on consent before withdrawal.",
+          "Requests: info@holdupagency.it. You may lodge a complaint with your supervisory authority (e.g. the Italian Garante for individuals in the EEA context)."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "International transfers",
+        "paragraphs": [
+          "Some providers are located in the USA; appropriate safeguards (e.g. DPF, SCCs) apply where required. The controller is established in the UAE; data may be accessible from that jurisdiction while EEA rights remain as described."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "Security",
+        "paragraphs": [
+          "We implement appropriate technical and organizational measures (HTTPS, credential handling on servers, access minimization). We do not operate a proprietary application database for bookings: appointment data is stored in the controller’s calendar and transactional emails."
+        ]
+      },
+      {
+        "id": "cookies-link",
+        "title": "Cookies",
+        "paragraphs": [
+          "See the Cookie Policy for details and preference controls."
+        ]
+      },
+      {
+        "id": "authority",
+        "title": "Supervisory authority",
+        "paragraphs": [
+          "Italian Data Protection Authority — www.garanteprivacy.it."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Changes",
+        "paragraphs": [
+          "We may update this policy; the date above reflects the last material revision."
+        ]
+      },
+      {
+        "id": "contacts",
+        "title": "Privacy contacts",
+        "paragraphs": [
+          "info@holdupagency.it — Holdup Agency, Sharjah Media City Free Zone, Sharjah, UAE."
+        ]
+      }
+    ]
+  }
+}

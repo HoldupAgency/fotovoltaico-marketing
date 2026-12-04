@@ -1,0 +1,134 @@
+{
+  "nav": {
+    "home": "Home",
+    "clients": "Clienti",
+    "works": "Lavori",
+    "videos": "Video",
+    "cases": "Case study",
+    "contact": "Contattaci",
+    "book": "Prenota una call",
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "homeAria": "Fotovoltaico Marketing, home",
+    "offices": "Padova · Dubai",
+    "agency": "Holdup Agency"
+  },
+  "home": {
+    "metaTitle": "Fotovoltaico Marketing | Lead e clienti per il fotovoltaico",
+    "metaDescription": "Marketing per aziende del fotovoltaico: campagne Meta e Google, video verticali e appuntamenti in calendario per installatori, distributori e produttori.",
+    "pill": "Portfolio · Settore energia",
+    "title": "Marketing[\\n]che porta[\\n]{risultati}[\\n]{concreti.}",
+    "subtitle": "I lavori, i video e i risultati per le aziende dell'energia che seguiamo: installatori, distributori e produttori.",
+    "ctaWorks": "Guarda i lavori",
+    "ctaCases": "Case study",
+    "meta": [
+      {
+        "k": "Settore",
+        "v": "Energia e fotovoltaico"
+      },
+      {
+        "k": "Servizi",
+        "v": "Ads · Video · Setter"
+      },
+      {
+        "k": "Sedi",
+        "v": "Padova · Dubai"
+      }
+    ],
+    "scroll": "Scroll",
+    "brands": "I brand che seguiamo",
+    "statsEyebrow": "I numeri",
+    "statsTitle": "Risultati, {non like.}",
+    "statsLead": "Partiamo dall'obiettivo di fatturato del cliente e lo traduciamo in installazioni, lead e appuntamenti in calendario.",
+    "worksEyebrow": "Lavori",
+    "worksTitle": "Cosa abbiamo fatto, {per chi.}",
+    "worksCta": "Tutti i lavori",
+    "videosEyebrow": "Libreria video",
+    "videosTitle": "Un angolo per {ogni lead.}",
+    "videosCta": "Tutti i video",
+    "casesEyebrow": "Case study",
+    "casesTitle": "Un sistema, {in numeri.}",
+    "casesCta": "Tutti i case study"
+  },
+  "showreel": {
+    "badge": "Showreel 2026",
+    "label": "Showreel",
+    "caption": "Video verticali per il settore energia",
+    "aria": "Guarda lo showreel"
+  },
+  "clients": {
+    "metaTitle": "Clienti nel settore fotovoltaico",
+    "metaDescription": "I brand del fotovoltaico e dell'energia che seguiamo: produttori, distributori e installatori. Lavori, video e risultati per ogni cliente.",
+    "pill": "Clienti",
+    "title": "I brand[\\n]{che seguiamo.}",
+    "lead": "Aziende del settore energia: produttori, distributori e installatori. Apri un cliente per vedere lavori e video.",
+    "work": "lavoro",
+    "worksPlural": "lavori",
+    "video": "video"
+  },
+  "client": {
+    "pill": "Cliente",
+    "metaTitle": "{name}: lavori e video marketing",
+    "back": "Tutti i clienti",
+    "sector": "Settore",
+    "works": "Lavori",
+    "videos": "Video",
+    "website": "Visita il sito ↗",
+    "metaDescription": "Campagne, video e risultati di marketing realizzati da Fotovoltaico Marketing per {name}, nel settore fotovoltaico e dell'energia.",
+    "worksEyebrow": "Lavori",
+    "worksTitle": "I lavori fatti {insieme.}",
+    "videosEyebrow": "Video",
+    "videosTitle": "I {video.}",
+    "empty": "Lavori e video in arrivo."
+  },
+  "works": {
+    "metaTitle": "Lavori: campagne per il fotovoltaico",
+    "metaDescription": "Campagne Meta e Google, video e sistemi di acquisizione clienti costruiti per installatori e aziende del fotovoltaico, con i risultati ottenuti.",
+    "pill": "Lavori",
+    "title": "Cosa abbiamo fatto,[\\n]{per chi.}",
+    "lead": "Campagne, video e sistemi di acquisizione costruiti per le aziende dell'energia."
+  },
+  "videos": {
+    "metaTitle": "Video marketing per il fotovoltaico",
+    "metaDescription": "La libreria dei video verticali prodotti per aziende del fotovoltaico: ads, video autorità e prodotto. Filtra per tipo o per cliente.",
+    "pill": "Libreria video",
+    "title": "Un angolo[\\n]{per ogni lead.}",
+    "lead": "Tutti i video verticali che abbiamo prodotto. Filtra per tipo o per cliente.",
+    "all": "Tutti",
+    "filterType": "Filtra per tipo",
+    "filterClient": "Filtra per cliente",
+    "empty": "Nessun video per questo filtro.",
+    "watch": "Guarda il video",
+    "close": "Chiudi video",
+    "comingSoon": "Video in arrivo",
+    "categories": {
+      "ads": "Ads",
+      "authority": "Autorità",
+      "product": "Prodotto"
+    }
+  },
+  "cases": {
+    "metaTitle": "Case study di marketing fotovoltaico",
+    "metaDescription": "Case study reali nel fotovoltaico: situazione iniziale, cosa abbiamo fatto e risultati in lead, appuntamenti e installazioni. Senza giri di parole.",
+    "pill": "Case study",
+    "title": "Risultati[\\n]{in numeri.}",
+    "lead": "Situazione iniziale, cosa abbiamo fatto, risultati. Senza giri di parole.",
+    "badge": "Case study",
+    "actions": "Cosa abbiamo fatto",
+    "read": "Leggi il case study"
+  },
+  "case": {
+    "back": "Tutti i case study",
+    "metaTitle": "Case study {name}",
+    "metaDescription": "Come abbiamo portato risultati a {name}: situazione iniziale, strategia e numeri del case study di marketing fotovoltaico.",
+    "allWorks": "Vedi tutti i lavori per {name} →",
+    "step1": "Situazione iniziale",
+    "step2": "Cosa abbiamo fatto",
+    "step3": "Risultati",
+    "videosEyebrow": "Video",
+    "videosTitle": "I video {della campagna.}"
+  },
+  "footer": {
+    "title": "Il prossimo case study[\\n]è {il tuo.}"
+  }
+}

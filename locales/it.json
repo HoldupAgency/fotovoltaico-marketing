@@ -1,0 +1,458 @@
+{
+  "meta": {
+    "siteName": "Fotovoltaico Marketing"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Team",
+    "ourWork": "I nostri lavori",
+    "cta": "Prenota una call"
+  },
+  "footer": {
+    "headline": "È ora di cambiare[\\n]le regole {del gioco}.",
+    "cta": "Prenota una call",
+    "aboutUs": {
+      "title": "/ABOUT US",
+      "links": [
+        {
+          "label": "Holdup Agency LLC\nDubai, Emirati Arabi Uniti",
+          "href": "#"
+        },
+        {
+          "label": "info@holdupagency.it",
+          "href": "mailto:info@holdupagency.it"
+        }
+      ]
+    },
+    "pages": {
+      "title": "/PAGES",
+      "links": [
+        {
+          "label": "Home",
+          "href": "/it"
+        },
+        {
+          "label": "Servizi",
+          "href": "/it/servizi"
+        },
+        {
+          "label": "Portfolio",
+          "href": "/it/i-nostri-lavori"
+        },
+        {
+          "label": "Team",
+          "href": "/it/team"
+        }
+      ]
+    },
+    "social": {
+      "title": "/SEGUICI SU",
+      "links": [
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/holdup_agency.it?igsh=cm11NmkyZGwzendm"
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/share/1J85Vacmeg/?mibextid=wwXIfr"
+        },
+        {
+          "label": "TikTok",
+          "href": "https://www.tiktok.com/@holdup_agency.it?_r=1&_t=ZN-95a3leNPaq6"
+        }
+      ]
+    },
+    "legal": {
+      "links": [
+        {
+          "label": "Cookie Policy",
+          "href": "/it/cookie-policy"
+        },
+        {
+          "label": "Privacy Policy",
+          "href": "/it/privacy-policy"
+        }
+      ]
+    },
+    "copyright": "© 2026 Fotovoltaico Marketing · Holdup Agency. All rights reserved."
+  },
+  "booking": {
+    "headline": "Compila il form\nper ricevere una",
+    "headlineAccent": "consulenza gratuita",
+    "title": "Prenota una call",
+    "stepType": "Scegli il tipo di call",
+    "stepDate": "Scegli una data",
+    "stepSlot": "Scegli un orario",
+    "stepForm": "I tuoi dati",
+    "stepConfirm": "Confermato!",
+    "duration": "min",
+    "noSlots": "Nessuno slot disponibile per questa data.",
+    "nameLabel": "Nome e cognome",
+    "namePlaceholder": "Mario Rossi",
+    "emailLabel": "Email",
+    "emailPlaceholder": "mario@email.com",
+    "messageLabel": "Dicci di più sul tuo progetto",
+    "messagePlaceholder": "Descrivi brevemente il tuo progetto...",
+    "name": "Nome completo",
+    "email": "Email",
+    "message": "Messaggio (opzionale)",
+    "confirm": "Conferma prenotazione",
+    "submit": "Invia richiesta",
+    "back": "Indietro",
+    "close": "Chiudi",
+    "confirmed": "La tua call è stata prenotata con successo!",
+    "meetLink": "Link Google Meet",
+    "dateLabel": "Data",
+    "timeLabel": "Orario",
+    "contactEmail": "info@holdupagency.it",
+    "contactLabel": "La nostra mail:",
+    "loading": "Caricamento...",
+    "slotTaken": "Lo slot non è più disponibile, scegline un altro.",
+    "error": "Si è verificato un errore, riprova."
+  },
+  "cookies": {
+    "banner": {
+      "title": "Cookie e strumenti di analisi",
+      "description": "Utilizziamo cookie tecnici necessari al funzionamento del sito e, solo con il tuo consenso, strumenti di analisi e marketing (Google Analytics 4 e Meta Pixel) per capire come viene usato il sito e misurare le campagne.",
+      "acceptAll": "Accetta tutti",
+      "reject": "Rifiuta marketing",
+      "manage": "Gestisci preferenze",
+      "privacyText": "Per maggiori informazioni consulta la nostra",
+      "cookiePolicyLabel": "Cookie Policy"
+    },
+    "modal": {
+      "title": "Preferenze cookie",
+      "closeAria": "Chiudi",
+      "introTitle": "Come usiamo i cookie",
+      "introText": "Puoi accettare o rifiutare i cookie di marketing/analitici. I cookie strettamente necessari restano attivi per erogare il servizio. Dettagli completi nella",
+      "introLinkLabel": "Cookie Policy",
+      "functionalTitle": "Cookie tecnici e funzionali",
+      "functionalStatus": "Sempre attivi",
+      "functionalDescription": "Necessari per il funzionamento del sito, sicurezza, bilanciamento del carico e memorizzazione della tua scelta sui cookie (prima parte). Non richiedono consenso ai sensi dell'art. 122 del Codice Privacy e del Provvedimento del Garante del giugno 2021.",
+      "marketingTitle": "Cookie di analisi e marketing",
+      "marketingDescription": "Google Analytics 4 e Meta Pixel raccolgono dati statistici e di conversione in forma aggregata o pseudonimizzata. Sono installati solo se acconsenti.",
+      "rejectAll": "Rifiuta tutti i non necessari",
+      "savePreferences": "Salva preferenze"
+    },
+    "managerAria": "Apri gestione cookie",
+    "cookiePolicy": {
+      "title": "Cookie Policy",
+      "subtitle": "Informativa estesa sui cookie e tecnologie simili — Fotovoltaico Marketing",
+      "lastUpdate": "22 aprile 2026",
+      "sidebarTitle": "Indice",
+      "sections": [
+        {
+          "id": "titolare",
+          "title": "Titolare del trattamento",
+          "paragraphs": [
+            "Il titolare del trattamento dei dati personali raccolti tramite questo sito è Holdup Agency, con sede operativa e contatti indicati nel footer del sito (Shams Business Center, Sharjah Media City Free Zone, Sharjah — Emirati Arabi Uniti). Email: info@holdupagency.it."
+          ]
+        },
+        {
+          "id": "intro",
+          "title": "Cosa sono i cookie",
+          "paragraphs": [
+            "I cookie sono piccoli file di testo che i siti visitati inviano al terminale dell'utente, dove vengono memorizzati per essere poi ritrasmessi agli stessi siti alla visita successiva.",
+            "Oltre ai cookie si possono usare tecnologie simili (es. local storage per memorizzare una preferenza di consenso). Questa informativa descrive cosa utilizziamo noi e per quali finalità."
+          ]
+        },
+        {
+          "id": "tecnici",
+          "title": "Cookie tecnici e strumenti necessari",
+          "paragraphs": [
+            "Questi strumenti sono necessari per la fruizione del sito e per adempiere a obblighi legali o per la sicurezza. Non richiedono consenso."
+          ],
+          "subsections": [
+            {
+              "title": "Hosting Vercel",
+              "badge": "Tecnico",
+              "paragraphs": [
+                "Il sito è ospitato su Vercel Inc. (USA). Possono essere usati cookie o identificativi di sessione per routing, sicurezza e prestazioni edge."
+              ],
+              "links": [
+                {
+                  "label": "Privacy Vercel",
+                  "href": "https://vercel.com/legal/privacy-policy"
+                }
+              ]
+            },
+            {
+              "title": "Preferenza cookie (local storage)",
+              "badge": "Tecnico",
+              "paragraphs": [
+                "Memorizziamo la tua scelta sui cookie (accettato/rifiutato marketing) e la data, chiave tecnica `holdup-cookie-consent`, per non mostrarti ripetutamente il banner oltre i termini indicati."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "marketing",
+          "title": "Cookie di analisi e marketing (consenso)",
+          "paragraphs": [
+            "Questi strumenti vengono attivati solo se clicchi «Accetta tutti» o abiliti la categoria nel pannello preferenze."
+          ],
+          "subsections": [
+            {
+              "title": "Google Analytics 4",
+              "badge": "Marketing / analytics",
+              "subtitle": "Fornitore: Google LLC (USA)",
+              "paragraphs": [
+                "Misuriamo visite, pagine viste e eventi in forma aggregata. Possono essere impostati cookie come `_ga`, `_ga_*`, `_gid`, `_gat` con durate tipiche fino a 24 mesi per `_ga`."
+              ],
+              "links": [
+                {
+                  "label": "Privacy Google",
+                  "href": "https://policies.google.com/privacy"
+                }
+              ]
+            },
+            {
+              "title": "Meta Pixel (Facebook)",
+              "badge": "Marketing",
+              "subtitle": "Fornitore: Meta Platforms Ireland Ltd / Meta Platforms Inc. (USA)",
+              "paragraphs": [
+                "Rilevazione conversioni e pubblicità misurabile. Possono essere usati cookie come `_fbp`."
+              ],
+              "links": [
+                {
+                  "label": "Politica dati Meta",
+                  "href": "https://www.facebook.com/privacy/policy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-giuridica",
+          "title": "Base giuridica",
+          "paragraphs": [
+            "Cookie tecnici e strumenti strettamente necessari: legittimo interesse del titolare e art. 6(1)(f) GDPR, in coerenza con le linee guida del Garante italiano.",
+            "Cookie di analisi e marketing: consenso dell'interessato ex art. 6(1)(a) GDPR e art. 122 T.U. Privacy."
+          ]
+        },
+        {
+          "id": "trasferimenti",
+          "title": "Trasferimenti extra-UE",
+          "paragraphs": [
+            "Alcuni fornitori (Google, Meta, Vercel) possono trattare dati negli Stati Uniti. Ove applicabile si avvale del Data Privacy Framework UE-USA e/o Clausole Contrattuali Standard approvate dalla Commissione Europea.",
+            "Il titolare ha sede negli Emirati Arabi Uniti: per gli utenti nello Spazio Economico Europeo segnaliamo che i dati possono essere trattati anche in tale Paese; le comunicazioni con il titolare e l'esercizio dei diritti restano garantiti come descritto nella Privacy Policy."
+          ]
+        },
+        {
+          "id": "conservazione",
+          "title": "Durata",
+          "paragraphs": [
+            "Durata dei singoli cookie: come indicato nelle tabelle di questa policy e nelle informative dei fornitori terzi.",
+            "Preferenza di rifiuto marketing: se rifiuti, ti chiederemo di nuovo la scelta dopo 5 giorni. Se accetti, manterremo la prova del consenso per un periodo ragionevole (es. 12 mesi) salvo aggiornamenti normativi."
+          ]
+        },
+        {
+          "id": "conseguenze",
+          "title": "Conseguenze del rifiuto",
+          "paragraphs": [
+            "Se rifiuti i cookie di marketing/analitici: il sito resta utilizzabile; non attiveremo GA4 né Meta Pixel.",
+            "Se accetti: potremo misurare audience e conversioni secondo le funzioni standard di tali strumenti."
+          ]
+        },
+        {
+          "id": "diritti",
+          "title": "Diritti dell'interessato",
+          "paragraphs": [
+            "Ai sensi degli artt. 15–22 GDPR puoi esercitare accesso, rettifica, cancellazione, limitazione, portabilità, opposizione e revoca del consenso per le attività basate sul consenso.",
+            "Contatto: info@holdupagency.it."
+          ]
+        },
+        {
+          "id": "autorita",
+          "title": "Autorità di controllo",
+          "paragraphs": [
+            "Garante per la Protezione dei Dati Personali — www.garanteprivacy.it — Piazza Venezia 11, 00187 Roma — PEC: protocollo@pec.gpdp.it."
+          ]
+        },
+        {
+          "id": "prima-terza",
+          "title": "Cookie di prima e terza parte",
+          "paragraphs": [
+            "Cookie di prima parte: impostati dal dominio fotovoltaicomarketing.it (es. memorizzazione preferenza consenso).",
+            "Cookie di terza parte: impostati da Google e Meta quando acconsenti all'uso degli strumenti di analytics/marketing."
+          ]
+        },
+        {
+          "id": "gestione",
+          "title": "Come gestire i cookie dal browser",
+          "paragraphs": [
+            "Puoi cancellare o bloccare i cookie dalle impostazioni del browser. Le istruzioni ufficiali sono disponibili per Chrome, Firefox, Safari ed Edge."
+          ],
+          "subsections": [
+            {
+              "title": "Link utili",
+              "links": [
+                {
+                  "label": "Chrome",
+                  "href": "https://support.google.com/chrome/answer/95647"
+                },
+                {
+                  "label": "Firefox",
+                  "href": "https://support.mozilla.org/it/kb/Gestione%20dei%20cookie"
+                },
+                {
+                  "label": "Safari",
+                  "href": "https://support.apple.com/it-it/guide/safari/sfri11471/mac"
+                },
+                {
+                  "label": "Edge",
+                  "href": "https://support.microsoft.com/it-it/microsoft-edge/eliminare-i-cookie-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "privacy-link",
+          "title": "Privacy Policy",
+          "paragraphs": [
+            "Per le finalità del trattamento dei dati personali, categorie di dati, destinatari e ulteriori informazioni vedi la Privacy Policy sul sito."
+          ]
+        },
+        {
+          "id": "aggiornamenti",
+          "title": "Aggiornamenti",
+          "paragraphs": [
+            "La presente Cookie Policy può essere aggiornata. La data in testa indica l'ultima revisione sostanziale."
+          ]
+        },
+        {
+          "id": "contatti",
+          "title": "Contatti",
+          "paragraphs": ["Per domande su questa informativa: info@holdupagency.it"]
+        }
+      ]
+    },
+    "privacyPolicy": {
+      "title": "Privacy Policy",
+      "subtitle": "Informativa privacy — Fotovoltaico Marketing",
+      "lastUpdate": "22 aprile 2026",
+      "sidebarTitle": "Indice",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Titolare e responsabile della privacy",
+          "paragraphs": [
+            "Titolare: Holdup Agency — Shams Business Center, Sharjah Media City Free Zone, Sharjah — Emirati Arabi Uniti. Email: info@holdupagency.it."
+          ]
+        },
+        {
+          "id": "intro",
+          "title": "Ambito",
+          "paragraphs": [
+            "Questa informativa descrive il trattamento dei dati personali effettuato tramite il sito fotovoltaicomarketing.it (e sottodomini gestiti dallo stesso titolare), inclusi moduli di contatto e prenotazione call."
+          ]
+        },
+        {
+          "id": "collected",
+          "title": "Dati raccolti",
+          "paragraphs": [
+            "Dati forniti volontariamente: tramite il modulo di prenotazione raccogliamo nome, indirizzo email, tipo di call, data e fascia oraria selezionate, messaggio opzionale.",
+            "Dati di navigazione e identificativi tecnici: log di server/hosting, indirizzo IP, user agent, e — solo previo consenso — dati raccolti tramite Google Analytics 4 e Meta Pixel.",
+            "Dati relativi al consenso cookie: preferenza e data memorizzate in locale sul dispositivo (local storage)."
+          ]
+        },
+        {
+          "id": "purposes",
+          "title": "Finalità e basi giuridiche",
+          "paragraphs": [
+            "Gestione richieste e prenotazioni call: esecuzione di misure precontrattuali/contrattuali ex art. 6(1)(b) GDPR.",
+            "Invio email transazionali (conferma, notifica interna): stessa base oppure legittimo interesse ex art. 6(1)(f) GDPR bilanciato con i tuoi diritti.",
+            "Creazione evento su Google Calendar del titolare: organizzazione dell'appuntamento ex art. 6(1)(b).",
+            "Misura audience e campagne (GA4, Meta Pixel): consenso ex art. 6(1)(a) GDPR.",
+            "Sicurezza, prevenzione abusi e conformità legale: legittimo interesse / obbligo legale ex art. 6(1)(c)(f)."
+          ]
+        },
+        {
+          "id": "recipients",
+          "title": "Destinatari e responsabili esterni",
+          "paragraphs": [
+            "I dati possono essere trattati da fornitori che agiscono come responsabili del trattamento o sub-responsabili, in base ai contratti di servizio."
+          ],
+          "subsections": [
+            {
+              "title": "Vercel Inc.",
+              "paragraphs": ["Hosting e distribuzione del sito (infrastruttura edge)."]
+            },
+            {
+              "title": "Google LLC / Google Ireland Limited",
+              "paragraphs": [
+                "Google Calendar API e account Google del titolare per creare l'evento di prenotazione; Google Analytics 4 solo con consenso."
+              ]
+            },
+            {
+              "title": "Meta Platforms",
+              "paragraphs": ["Meta Pixel solo con consenso marketing."]
+            },
+            {
+              "title": "Resend Inc.",
+              "paragraphs": [
+                "Invio delle email transazionali (conferma prenotazione e notifica al team). I contenuti delle email includono i dati inseriti nel modulo."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retention",
+          "title": "Conservazione",
+          "paragraphs": [
+            "Dati prenotazione: conservati nell'agenda Google Calendar del titolare fino a cancellazione o revoca, salvo obblighi contabili o di legge.",
+            "Log email provider: secondo policy del fornitore (tipicamente periodi limitati per anti-abuso e deliverability).",
+            "Dati analytics/marketing: secondo le impostazioni e policy di Google e Meta; revocando il consenso interrompiamo nuove raccolte tramite questi strumenti."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Diritti dell'interessato",
+          "paragraphs": [
+            "Diritti di accesso, rettifica, cancellazione, limitazione, portabilità, opposizione ove applicabile, revoca del consenso senza pregiudicare la liceità del trattamento basata sul consenso prima della revoca.",
+            "Richieste: info@holdupagency.it. Hai diritto di proporre reclamo al Garante (Italia) se risiedi o operi nello SEE."
+          ]
+        },
+        {
+          "id": "transfers",
+          "title": "Trasferimenti internazionali",
+          "paragraphs": [
+            "Alcuni fornitori sono stabiliti negli USA: ove previsto si applicano garanzie adeguate (es. DPF, SCC). Il titolare è stabilito negli UAE: i dati possono essere accessibili dal titolare in tale giurisdizione; per gli interessati nello SEE indichiamo le garanzie contrattuali e i diritti come sopra."
+          ]
+        },
+        {
+          "id": "security",
+          "title": "Sicurezza",
+          "paragraphs": [
+            "Adottiamo misure tecniche e organizzative appropriate (connessioni HTTPS, gestione credenziali su server, limitazione degli accessi). Non utilizziamo un database applicativo proprietario per le prenotazioni: i dati dell'appuntamento sono registrati nel calendario del titolare e nelle email transazionali."
+          ]
+        },
+        {
+          "id": "cookies-link",
+          "title": "Cookie",
+          "paragraphs": ["Per dettaglio sui cookie e sulle preferenze vedi la Cookie Policy."]
+        },
+        {
+          "id": "authority",
+          "title": "Autorità di controllo",
+          "paragraphs": ["Garante per la Protezione dei Dati Personali — www.garanteprivacy.it."]
+        },
+        {
+          "id": "changes",
+          "title": "Modifiche",
+          "paragraphs": [
+            "Possiamo aggiornare questa informativa; la data in testa indica l'ultima revisione rilevante."
+          ]
+        },
+        {
+          "id": "contacts",
+          "title": "Contatti privacy",
+          "paragraphs": [
+            "info@holdupagency.it — Holdup Agency, Sharjah Media City Free Zone, Sharjah, UAE."
+          ]
+        }
+      ]
+    }
+  }
+}

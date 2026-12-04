@@ -1,0 +1,169 @@
+/*
+ * Holdup Solar — tema della sezione /solar.
+ *
+ * Ridefinisce i token del sito principale (--background, --foreground, --accent)
+ * solo dentro `.solar`: i componenti condivisi (ArrowButton, BookingModal, ...)
+ * prendono automaticamente nero caldo + arancione senza duplicarli.
+ */
+
+/* Token su `html:has(.solar)` (specificità > :root): così anche gli alias
+   --color-* di Tailwind e il cookie banner (fuori da .solar) diventano Solar. */
+html:has(.solar),
+.solar {
+  --background: #f4efea; /* avorio caldo: testo chiaro su fondo scuro */
+  --foreground: #0a0908; /* nero caldo */
+  --accent: #ff5b1f;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+}
+
+.solar {
+
+  --s-surface: #141110;
+  --s-surface-2: #1d1916;
+  --s-line: rgb(244 239 234 / 0.1);
+  --s-muted: #a0958c;
+  --s-orange-2: #ff3d00;
+
+  background: var(--foreground);
+  color: var(--background);
+  font-family: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+  min-height: 100svh;
+}
+
+.solar ::selection {
+  background: var(--accent);
+  color: var(--foreground);
+}
+
+.solar :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+@layer base {
+  .solar p {
+    font-family: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
+  }
+
+  .solar h1,
+  .solar h2,
+  .solar h3 {
+    font-family: var(--font-bricolage), "Helvetica Neue", Arial, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.035em;
+  }
+}
+
+/* `{parola}` nei titoli: nel sito principale è Instrument Serif italic,
+   qui diventa l'accento arancione (stesso componente AnimatedWordsReveal). */
+.solar .font-instrument-serif-italic {
+  font-family: inherit;
+  font-style: normal;
+  background: linear-gradient(90deg, #ff7a00, var(--s-orange-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Sfondi ---------- */
+
+.s-grid-squares {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgb(244 239 234 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(244 239 234 / 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 35%, #000 20%, transparent 100%);
+}
+
+.s-glow {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 9999px;
+  filter: blur(40px);
+  background: radial-gradient(
+    circle,
+    rgb(255 91 31 / 0.75) 0%,
+    rgb(232 37 10 / 0.32) 38%,
+    rgb(232 37 10 / 0) 70%
+  );
+}
+
+.s-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Placeholder media: tinta calda + griglia, finché non arrivano immagini/copertine */
+.s-media-placeholder {
+  background:
+    radial-gradient(120% 90% at 85% 110%, rgb(255 91 31 / 0.45), transparent 55%),
+    linear-gradient(rgb(244 239 234 / 0.05) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, rgb(244 239 234 / 0.05) 1px, transparent 1px) 0 0 / 32px 32px,
+    var(--s-surface-2);
+}
+
+/* ---------- UI ---------- */
+
+.s-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: var(--accent);
+  box-shadow: 0 0 10px 2px rgb(255 91 31 / 0.8);
+  animation: s-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes s-pulse {
+  50% {
+    box-shadow: 0 0 18px 5px rgb(255 91 31 / 0.45);
+  }
+}
+
+.s-bar {
+  display: inline-block;
+  width: 40px;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #ff7a00, var(--s-orange-2));
+}
+
+/* Marquee loghi */
+.s-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: s-marquee 38s linear infinite;
+}
+
+.s-marquee:hover .s-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes s-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .s-marquee-track,
+  .s-pill-dot {
+    animation: none;
+  }
+}
+
+/* Overscroll / rimbalzo: niente grigio del sito principale dietro la sezione */
+html:has(.solar),
+html:has(.solar) body {
+  background: #0a0908;
+}
