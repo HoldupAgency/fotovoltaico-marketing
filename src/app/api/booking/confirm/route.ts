@@ -10,6 +10,13 @@ import { sendBookingConfirmation, sendBookingNotification } from "@/lib/email";
 const bodySchema = z.object({
   name: z.string().min(1).max(100),
   email: z.string().email(),
+  // Numero di telefono: cifre, spazi, +, -, punti e parentesi; almeno 6 cifre.
+  phone: z
+    .string()
+    .trim()
+    .max(30)
+    .regex(/^\+?[\d\s().-]+$/)
+    .refine((v) => v.replace(/\D/g, "").length >= 6),
   callType: z.string().min(1),
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   startTime: z.string().regex(/^\d{2}:\d{2}$/),
@@ -29,7 +36,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const { name, email, callType: callTypeId, date, startTime, endTime, message } = parsed.data;
+    const { name, email, phone, callType: callTypeId, date, startTime, endTime, message } = parsed.data;
 
     const callType = getCallType(callTypeId);
     if (!callType) {
@@ -46,7 +53,7 @@ export async function POST(req: NextRequest) {
 
     const event = await createCalendarEvent({
       summary: `${callType.label.it} — ${name}`,
-      description: `Prenotazione da ${name} (${email})${message ? `\n\nMessaggio: ${message}` : ""}`,
+      description: `Prenotazione da ${name} (${email}, tel. ${phone})${message ? `\n\nMessaggio: ${message}` : ""}`,
       date,
       startTime,
       endTime,
@@ -66,7 +73,7 @@ export async function POST(req: NextRequest) {
 
       await Promise.all([
         sendBookingConfirmation(emailParams),
-        sendBookingNotification({ ...emailParams, message }),
+        sendBookingNotification({ ...emailParams, phone, message }),
       ]);
     } catch (emailErr) {
       console.error("Email delivery failed (booking still confirmed):", emailErr);

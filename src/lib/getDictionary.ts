@@ -70,6 +70,8 @@ export interface Dictionary {
     namePlaceholder: string;
     emailLabel: string;
     emailPlaceholder: string;
+    phoneLabel: string;
+    phonePlaceholder: string;
     messageLabel: string;
     messagePlaceholder: string;
     name: string;

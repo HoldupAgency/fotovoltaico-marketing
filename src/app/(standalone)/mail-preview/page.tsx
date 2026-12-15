@@ -7,6 +7,7 @@ import BookingClientEmail from "@/components/emails/BookingClientEmail";
 const SAMPLE_DATA = {
   name: "Marco Rossi",
   email: "marco.rossi@example.com",
+  phone: "+39 333 123 4567",
   callType: "Consulenza",
   date: "2026-03-15",
   startTime: "10:00",

@@ -3,6 +3,7 @@ import React from "react";
 interface BookingAdminEmailProps {
   name: string;
   email: string;
+  phone?: string;
   callType: string;
   date: string;
   startTime: string;
@@ -14,6 +15,7 @@ interface BookingAdminEmailProps {
 export default function BookingAdminEmail({
   name,
   email,
+  phone,
   callType,
   date,
   startTime,
@@ -74,6 +76,8 @@ export default function BookingAdminEmail({
           <DetailRow value={name} />
           {/* Email */}
           <DetailRow value={email} />
+          {/* Phone */}
+          {phone && <DetailRow value={phone} />}
           {/* Call type */}
           <DetailRow value={callType} />
           {/* Date */}

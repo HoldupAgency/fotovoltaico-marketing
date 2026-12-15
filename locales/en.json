@@ -91,6 +91,8 @@
     "namePlaceholder": "John Doe",
     "emailLabel": "Email",
     "emailPlaceholder": "john@email.com",
+    "phoneLabel": "Phone",
+    "phonePlaceholder": "+44 7700 900123",
     "messageLabel": "Tell us more about your project",
     "messagePlaceholder": "Briefly describe your project...",
     "name": "Full name",

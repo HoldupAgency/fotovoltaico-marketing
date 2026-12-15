@@ -50,8 +50,8 @@ export async function sendBookingConfirmation(params: BookingEmailParams) {
   });
 }
 
-export async function sendBookingNotification(params: BookingEmailParams & { message?: string }) {
-  const { name, to, callType, date, startTime, endTime, meetLink, message } = params;
+export async function sendBookingNotification(params: BookingEmailParams & { phone: string; message?: string }) {
+  const { name, to, phone, callType, date, startTime, endTime, meetLink, message } = params;
 
   // Send a separate email to each admin to ensure reliable delivery
   await Promise.all(
@@ -63,6 +63,7 @@ export async function sendBookingNotification(params: BookingEmailParams & { mes
         react: React.createElement(BookingAdminEmail, {
           name,
           email: to,
+          phone,
           callType,
           date,
           startTime,

@@ -50,6 +50,7 @@ export default function BookingModal({ dict }: { dict: Dictionary }) {
   const [loadingSlots, setLoadingSlots] = useState(false);
   const [formName, setFormName] = useState("");
   const [formEmail, setFormEmail] = useState("");
+  const [formPhone, setFormPhone] = useState("");
   const [formMessage, setFormMessage] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [meetLink, setMeetLink] = useState("");
@@ -70,6 +71,7 @@ export default function BookingModal({ dict }: { dict: Dictionary }) {
         setSlots([]);
         setFormName("");
         setFormEmail("");
+        setFormPhone("");
         setFormMessage("");
         setMeetLink("");
         setError("");
@@ -125,6 +127,7 @@ export default function BookingModal({ dict }: { dict: Dictionary }) {
         body: JSON.stringify({
           name: formName,
           email: formEmail,
+          phone: formPhone,
           callType: selectedType.id,
           date: selectedDate,
           startTime: selectedSlot.start,
@@ -147,7 +150,7 @@ export default function BookingModal({ dict }: { dict: Dictionary }) {
     } finally {
       setSubmitting(false);
     }
-  }, [selectedType, selectedDate, selectedSlot, formName, formEmail, formMessage, animateStepChange, t]);
+  }, [selectedType, selectedDate, selectedSlot, formName, formEmail, formPhone, formMessage, animateStepChange, t]);
 
   const today = new Date();
   const todayStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
@@ -373,7 +376,7 @@ export default function BookingModal({ dict }: { dict: Dictionary }) {
                 </span>
               </div>
 
-              {/* Name + Email row */}
+              {/* Name + Email + Phone */}
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 <div className="flex flex-col gap-2">
                   <label className="font-inter-tight-regular text-foreground text-[14px]">{t.nameLabel}</label>
@@ -392,6 +395,18 @@ export default function BookingModal({ dict }: { dict: Dictionary }) {
                     placeholder={t.emailPlaceholder}
                     value={formEmail}
                     onChange={(e) => setFormEmail(e.target.value)}
+                    className="font-satoshi text-foreground placeholder:text-foreground/30 rounded-xl border border-[#e0e0e0] bg-[#f5f5f5] px-4 py-3.5 text-[14px] outline-none transition-colors focus:border-[#aaa]"
+                  />
+                </div>
+                <div className="flex flex-col gap-2 sm:col-span-2">
+                  <label className="font-inter-tight-regular text-foreground text-[14px]">{t.phoneLabel}</label>
+                  <input
+                    type="tel"
+                    autoComplete="tel"
+                    inputMode="tel"
+                    placeholder={t.phonePlaceholder}
+                    value={formPhone}
+                    onChange={(e) => setFormPhone(e.target.value)}
                     className="font-satoshi text-foreground placeholder:text-foreground/30 rounded-xl border border-[#e0e0e0] bg-[#f5f5f5] px-4 py-3.5 text-[14px] outline-none transition-colors focus:border-[#aaa]"
                   />
                 </div>
@@ -480,7 +495,7 @@ export default function BookingModal({ dict }: { dict: Dictionary }) {
                 {step === "form" && (
                   <button
                     onClick={handleSubmit}
-                    disabled={!formName || !formEmail || submitting}
+                    disabled={!formName || !formEmail || !formPhone.trim() || submitting}
                     className="font-satoshi bg-accent text-background flex items-center gap-2 rounded-full px-6 py-3 text-[14px] font-medium transition-opacity duration-200 hover:opacity-90 disabled:opacity-40"
                   >
                     {submitting ? t.loading : t.submit}

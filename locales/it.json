@@ -91,6 +91,8 @@
     "namePlaceholder": "Mario Rossi",
     "emailLabel": "Email",
     "emailPlaceholder": "mario@email.com",
+    "phoneLabel": "Telefono",
+    "phonePlaceholder": "+39 333 123 4567",
     "messageLabel": "Dicci di più sul tuo progetto",
     "messagePlaceholder": "Descrivi brevemente il tuo progetto...",
     "name": "Nome completo",
